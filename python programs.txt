@@ -1,0 +1,118 @@
+1.palindrome.
+
+text = input("Enter a string: ") 
+reversed_text = "" 
+for ch in text:
+ reversed_text = ch + reversed_text    
+if text == reversed_text: 
+print("It is a palindrome") 
+else: 
+print("It is not a palindrome")
+
+2.reverse a string.
+
+text=input("enter a string:")
+reverse_text=""
+for ch in text:
+reverse_text=ch+reverse_text
+print("reversed_text:",reversed_text)
+
+3.last unique element.
+
+numbers=[4,5,1,2,5,4,8,7]
+last_unique=none
+for item in numbers:
+count=0
+for other in numbers:
+     if item==numbers
+     count=count+1
+if count==1:
+    last_unique=item
+if last_unique==1:
+last_unique=item
+if last_unique==none:
+print("no unique element found")
+else:
+print("last unique element:",last_unique)
+
+
+4.Anagram
+
+first = input("Enter first string: ")
+second = input("Enter second string: ")
+ is_anagram = True 
+ for ch in first:    
+count1 = 0    
+for x in first:       
+ if x == ch:       
+     count1 = count1 + 1 
+   count2 = 0 
+   for x in second:     
+   if x == ch:           
+ count2 = count2 + 1
+    if count1 != count2:       
+ is_anagram = False
+ for ch in second:   
+ count1 = 0   
+ for x in first:        
+if x == ch:           
+
+ count1 = count1 + 1   
+ count2 = 0    
+for x in second:      
+ if x == ch:  
+  count2 = count2 + 1
+    if count1 != count2:        
+is_anagram = False Page 3 of 8if is_anagram:
+ print("The strings are anagrams") 
+else: 
+print("The strings are not anagrams")
+
+
+5.Remove duplicate elements from a list.
+
+numbers = [1, 2, 2, 3, 4, 4, 5, 1]
+ result = [] for item in numbers: 
+found = False for r in result: 
+if r == item:
+ found = True 
+if found == False:
+ result = result + [item]    
+print("Original list:", numbers) 
+print("Without duplicates:", result)
+
+6.Count frequency.
+
+text = input("Enter a string: ")
+ frequency = {} 
+for ch in text: 
+if ch in frequency: 
+frequency[ch] = frequency[ch] + 1 
+else: 
+frequency[ch] = 1 
+for ch in frequency: 
+print(ch, ":", frequency[ch])
+
+7.Common Elements.
+
+list1=[1,2,3,4,5,6]
+list2=[4,5,6,7,8,9]
+common=[]
+for a in list 1:
+for b in list 2:
+if a==b:
+already_added=false
+for c in common:
+if c==a:
+already_added=true
+if already_added=false:
+common=common+[a]
+print("common elements:",common)
+
+8.print multiplication table.
+
+number = int(input("Enter a number: ")) 
+for i in range(1, 11):
+ print(number, "x", i, "=", number * i)
+
+
